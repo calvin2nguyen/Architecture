@@ -1,0 +1,22 @@
+export const songs = [
+  { id: 1, title: "Blinding Lights", artist: "The Weeknd" },
+  { id: 2, title: "Starboy", artist: "The Weeknd" },
+  { id: 3, title: "HUMBLE", artist: "Kendrick Lamar" },
+  { id: 4, title: "N95", artist: "Kendrick Lamar" },
+  { id: 5, title: "Money Trees", artist: "Kendrick Lamar" },
+  { id: 6, title: "Die For You", artist: "The Weeknd" },
+  { id: 7, title: "Goosebumps", artist: "Travis Scott" },
+  { id: 8, title: "SICKO MODE", artist: "Travis Scott" },
+  { id: 9, title: "FE!N", artist: "Travis Scott" },
+  { id: 10, title: "One Dance", artist: "Drake" },
+  { id: 11, title: "God's Plan", artist: "Drake" },
+  { id: 12, title: "Passionfruit", artist: "Drake" },
+  { id: 13, title: "Levitating", artist: "Dua Lipa" },
+  { id: 14, title: "New Rules", artist: "Dua Lipa" },
+  { id: 15, title: "Stay", artist: "The Kid LAROI" },
+  { id: 16, title: "Industry Baby", artist: "Lil Nas X" },
+  { id: 17, title: "As It Was", artist: "Harry Styles" },
+  { id: 18, title: "Bad Habit", artist: "Steve Lacy" },
+  { id: 19, title: "Sunflower", artist: "Post Malone" },
+  { id: 20, title: "Circles", artist: "Post Malone" }
+];
