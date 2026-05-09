@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import searchRoutes from "./routes/searchRoutes.js";
 
 const app = express();
 const PORT = 5000;
@@ -10,21 +11,20 @@ app.use(cors({
 
 app.use(express.json());
 
-const songs = [
-  { id: 1, title: "Blinding Lights", artist: "The Weeknd" },
-  { id: 2, title: "Starboy", artist: "The Weeknd" },
-  { id: 3, title: "HUMBLE", artist: "Kendrick Lamar" },
-  { id: 4, title: "N95", artist: "Kendrick Lamar" }
-];
+app.use("/api", searchRoutes);
 
-app.get("/api/search", (req, res) => {
-  const query = req.query.q?.toLowerCase() || "";
+app.use((req, res) => {
+  res.status(404).json({
+    error: "Route not found"
+  });
+});
 
-  const results = songs.filter(song =>
-    song.title.toLowerCase().includes(query)
-  );
+app.use((err, req, res, next) => {
+  console.error(err.stack);
 
-  res.json(results);
+  res.status(500).json({
+    error: "Internal Server Error"
+  });
 });
 
 app.listen(PORT, () => {
